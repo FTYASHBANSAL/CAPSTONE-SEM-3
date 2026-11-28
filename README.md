@@ -102,44 +102,6 @@ Version Control| Git, GitHub
 
 ---
 
-📂 Project Structure
-
-CAPSTONE-SEM-3/
-│
-├── backend/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── middleware/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   ├── sockets/
-│   │   ├── seed/
-│   │   └── utils/
-│   │
-│   ├── tests/
-│   └── package.json
-│
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   └── pages/
-│   │
-│   └── package.json
-│
-├── docs/
-│   └── TESTING.md
-│
-├── postman/
-│   └── ecommerce.postman_collection.json
-│
-├── .gitignore
-├── README.md
-└── package-lock.json
-
----
-
 ⚙️ Installation and Setup
 
 Prerequisites
@@ -154,7 +116,7 @@ Make sure the following tools are installed:
 
 1. Clone the Repository
 
-git clone https://github.com/FTYASHBANSAL/CAPSTONE-SEM-3.git
+git clone https://github.com/FTYASBANSAL/CAPSTONE-SEM-3.git
 
 cd CAPSTONE-SEM-3
 
@@ -173,22 +135,6 @@ MONGO_URI=your_mongodb_connection_string
 
 JWT_ACCESS_SECRET=your_access_secret
 JWT_REFRESH_SECRET=your_refresh_secret
-
-CLIENT_URL=http://localhost:5173
-
-USE_TRANSACTIONS=false
-
-Use strong private secrets and never upload your actual ".env" file to GitHub.
-
-For MongoDB transaction support, configure a replica set and enable "USE_TRANSACTIONS=true".
-
-Start the backend:
-
-npm run dev
-
-The backend will run on:
-
-"http://localhost:5000"
 
 3. Frontend Setup
 
