@@ -200,9 +200,6 @@ npm install
 
 npm run dev
 
-The frontend will be available at:
-
-"http://localhost:5173"
 
 4. Database Setup
 
@@ -214,9 +211,6 @@ cd backend
 
 npm run seed
 
-Warning: The seed script clears existing collections in the configured database before inserting demonstration data. Use only a disposable development database.
-
----
 
 🧪 Testing and Quality Assurance
 
@@ -308,7 +302,7 @@ Repository: CAPSTONE-SEM-3
 
 Development Areas: Frontend Development, Backend Development, Database Management, API Integration and Software Testing.
 
-Author: FTYASHBANSAL
+Author: YASH BANSAL
 
 ---
 
